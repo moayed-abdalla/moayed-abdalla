@@ -3,7 +3,7 @@
 ### I am currently working on
  - Commit (currently in [alpha](https://www.commitapp.dev) )
 
-   A task management and notes app for maximalists with the goal for it to integrate into anyones day to day life and enable them with project management methods for better analysis and tracking all while still being able to be easily used as a no fuss task solution if the user wishes to to be simpler.
+   A task management and notes app for maximalists with the goal for it to integrate into anyones day to day life and enable them with project management methods for better analysis and tracking all while still being able to be easily used as a no fuss task solution if the user wishes for simplicity.
 
  - [Recipe Almanac](https://RecipeAlmanac.xyz)
  
